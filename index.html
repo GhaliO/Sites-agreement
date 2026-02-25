@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kalam Kulture + Scope House — Design Intake & Agreement</title>
+
+  <!-- Optional Google Fonts (used when selected) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Montserrat:wght@400;600;800&family=Bebas+Neue&family=Playfair+Display:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0b0b0d;
+      --card:#121218;
+      --muted:#9aa0a6;
+      --text:#f2f2f5;
+      --line:#222232;
+      --good:#2ecc71;
+      --warn:#f39c12;
+      --bad:#e74c3c;
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#050507, #0b0b0d 30%, #06060a);
+      color:var(--text);
+      font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+    .wrap{max-width:1100px;margin:0 auto;padding:22px}
+    header{
+      display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;
+      margin-bottom:14px;
+    }
+    .title{display:flex;flex-direction:column;gap:6px}
+    h1{margin:0;font-size:22px;letter-spacing:.2px}
+    .sub{color:var(--muted);font-size:13px;max-width:740px;line-height:1.45}
+    .pillbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+    .pill{
+      border:1px solid var(--line); background:rgba(255,255,255,.03);
+      padding:9px 12px;border-radius:999px;font-size:12px;color:var(--muted)
+    }
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    @media (max-width: 900px){.grid{grid-template-columns:1fr}}
+    .card{
+      background:rgba(255,255,255,.03);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      padding:16px;
+      box-shadow:0 8px 22px rgba(0,0,0,.25);
+    }
+    .card h2{margin:0 0 10px 0;font-size:16px}
+    .hint{color:var(--muted);font-size:12px;line-height:1.45;margin:6px 0 12px}
+    label{display:block;font-size:12px;color:#d8d8df;margin:10px 0 6px}
+    input[type="text"], input[type="url"], textarea, select{
+      width:100%;
+      background:#0f0f16;border:1px solid #26263a;color:var(--text);
+      padding:10px 10px;border-radius:12px;outline:none;
+      font-size:13px;
+    }
+    textarea{min-height:90px;resize:vertical}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    @media (max-width: 520px){.row{grid-template-columns:1fr}}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{
+      border:1px solid #2a2a3f;background:#0f0f16;color:#cfd2da;
+      padding:8px 10px;border-radius:999px;font-size:12px;cursor:pointer;user-select:none;
+    }
+    .chip[data-on="1"]{border-color:#3b82f6;background:rgba(59,130,246,.12);color:#eaf2ff}
+    .brandTabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+    .tab{
+      border:1px solid var(--line); background:rgba(255,255,255,.03);
+      padding:9px 12px;border-radius:12px;font-size:12px;color:#cfd2da;cursor:pointer;
+    }
+    .tab.active{border-color:#3b82f6;background:rgba(59,130,246,.12)}
+    .preview{
+      border-radius:16px;border:1px dashed #2a2a3f;background:#0d0d14;padding:14px;margin-top:12px;
+    }
+    .preview .hero{
+      border-radius:14px;padding:16px;
+      background:linear-gradient(135deg, rgba(255,255,255,.06), rgba(255,255,255,.01));
+      border:1px solid rgba(255,255,255,.06);
+    }
+    .preview .kicker{font-size:12px;color:var(--muted);margin-bottom:6px}
+    .preview .headline{font-size:22px;margin:0 0 6px 0}
+    .preview .cta{
+      display:inline-block;margin-top:10px;border-radius:12px;padding:10px 12px;
+      border:1px solid rgba(255,255,255,.12);text-decoration:none;color:inherit
+    }
+    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    button{
+      border:none;border-radius:12px;padding:10px 12px;
+      background:#3b82f6;color:white;font-weight:600;cursor:pointer;
+    }
+    button.secondary{background:#171726;border:1px solid #2a2a3f;color:#d9dbe3}
+    button.danger{background:#c0392b}
+    .agreeRow{display:flex;gap:10px;align-items:flex-start;margin-top:10px}
+    .agreeRow input{margin-top:3px}
+    .tiny{font-size:12px;color:var(--muted);line-height:1.45}
+    .success{border:1px solid rgba(46,204,113,.35);background:rgba(46,204,113,.08)}
+    .warnBox{border:1px solid rgba(243,156,18,.35);background:rgba(243,156,18,.08)}
+    pre{
+      white-space:pre-wrap;word-wrap:break-word;
+      background:#0b0b12;border:1px solid #24243a;border-radius:12px;padding:12px;
+      color:#d6d8e0;font-size:12px;line-height:1.45;max-height:260px;overflow:auto;
+    }
+    .footer{margin-top:16px;color:var(--muted);font-size:12px}
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <h1>Design Intake + Agreement (Kalam Kulture + Scope House)</h1>
+        <div class="sub">
+          Fill out the design details for each website. Choose fonts/colors to match your vision.
+          At the end, type your name to sign and click “Confirm & Submit”. You can download your submission as a JSON file.
+        </div>
+      </div>
+      <div class="pillbar">
+        <div class="pill">AI-ready answers</div>
+        <div class="pill">Fonts + color pickers</div>
+        <div class="pill">Digital confirmation</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- LEFT: FORM -->
+      <div class="card">
+        <h2>1) Website Intake Form</h2>
+        <div class="hint">
+          Tip: write like you’re describing it to a designer + AI.
+          Example: “Minimal luxury, black/cream, bold header font, large hero image, sticky add-to-cart.”
+        </div>
+
+        <div class="brandTabs">
+          <div class="tab active" id="tab-kalam" onclick="switchBrand('kalam')">Kalam Kulture</div>
+          <div class="tab" id="tab-scope" onclick="switchBrand('scope')">Scope House</div>
+        </div>
+
+        <div class="row">
+          <div>
+            <label>Brand vibe keywords (click to toggle)</label>
+            <div class="chips" id="chips"></div>
+            <div class="tiny">Examples: Luxury, Minimal, Bold, Clean, Streetwear, Sneaker Boutique</div>
+          </div>
+          <div>
+            <label>Primary goal</label>
+            <select id="goal">
+              <option value="">Select one</option>
+              <option>Sell products (standard storefront)</option>
+              <option>Build hype for drops (limited releases)</option>
+              <option>Showcase brand + collect emails</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <label>Brand description (3–5 sentences)</label>
+        <textarea id="desc" placeholder="Example: Premium streetwear brand targeting ages 18–30. Minimal, bold typography. Focus on limited drops and clean product pages..."></textarea>
+
+        <div class="row">
+          <div>
+            <label>Target audience (age/location/interests)</label>
+            <input id="audience" type="text" placeholder="Example: 18–30, US/EU, sneaker + streetwear shoppers, Nike/Jordan fans" />
+          </div>
+          <div>
+            <label>Must-have sections (homepage order)</label>
+            <input id="sections" type="text" placeholder="Example: Hero → New Arrivals → Collections → Instagram → Newsletter" />
+          </div>
+        </div>
+
+        <h2 style="margin-top:14px;">2) Style Controls</h2>
+        <div class="row">
+          <div>
+            <label>Header font</label>
+            <select id="fontHeader" onchange="updatePreview()">
+              <option value="Montserrat">Montserrat (modern bold)</option>
+              <option value="Bebas Neue">Bebas Neue (streetwear/impact)</option>
+              <option value="Playfair Display">Playfair Display (luxury serif)</option>
+              <option value="Inter">Inter (clean minimal)</option>
+            </select>
+          </div>
+          <div>
+            <label>Body font</label>
+            <select id="fontBody" onchange="updatePreview()">
+              <option value="Inter">Inter (clean minimal)</option>
+              <option value="Montserrat">Montserrat</option>
+              <option value="Playfair Display">Playfair Display</option>
+              <option value="Arial">Arial (fallback)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div>
+            <label>Primary color</label>
+            <input id="cPrimary" type="color" value="#000000" onchange="updatePreview()" />
+          </div>
+          <div>
+            <label>Secondary color</label>
+            <input id="cSecondary" type="color" value="#f5f5dc" onchange="updatePreview()" />
+          </div>
+        </div>
+        <div class="row">
+          <div>
+            <label>Accent color</label>
+            <input id="cAccent" type="color" value="#3b82f6" onchange="updatePreview()" />
+          </div>
+          <div>
+            <label>Background color</label>
+            <input id="cBg" type="color" value="#0b0b0d" onchange="updatePreview()" />
+          </div>
+        </div>
+
+        <label>Product page features (comma-separated)</label>
+        <input id="pdp" type="text" placeholder="Example: zoom, sticky add-to-cart, size guide, reviews, trust badges, variant swatches" />
+
+        <label>Functionality requirements</label>
+        <textarea id="func" placeholder="Example: EU/US size toggle, currency switcher, drop countdown timer, bundles, pre-orders, wholesale login..."></textarea>
+
+        <label>3 reference websites (links + what you like)</label>
+        <textarea id="refs" placeholder="1) https://... — I like the hero and typography
+2) https://... — I like the product grid spacing
+3) https://... — I like the navigation + mobile layout"></textarea>
+
+        <h2 style="margin-top:14px;">3) Agreement + Signature</h2>
+        <div class="tiny warnBox card" style="padding:12px;margin-top:8px;">
+          <b>Agreement summary:</b> You confirm this intake reflects your desired direction. Major changes outside this direction may require extra fees.
+          Development begins after deposit is paid. Ownership is transferred after full payment.
+        </div>
+
+        <label>Type full name to sign</label>
+        <input id="sigName" type="text" placeholder="Example: Adan Lastname" />
+
+        <div class="agreeRow">
+          <input id="agree" type="checkbox" />
+          <div class="tiny">
+            I confirm the information provided is accurate and I agree to proceed under the development terms described above.
+          </div>
+        </div>
+
+        <div class="actions">
+          <button onclick="confirmSubmit()">Confirm & Submit</button>
+          <button class="secondary" onclick="downloadJSON()">Download JSON</button>
+          <button class="secondary" onclick="window.print()">Print / Save as PDF</button>
+          <button class="danger" onclick="resetBrand()">Reset This Brand</button>
+        </div>
+
+        <div class="footer">
+          Hosting tip: Upload this file to Netlify/Vercel/GitHub Pages and send Adan the link.
+        </div>
+      </div>
+
+      <!-- RIGHT: LIVE PREVIEW + OUTPUT -->
+      <div class="card">
+        <h2>Live Style Preview</h2>
+        <div class="hint">This preview updates using your font + colors so you can “see” the vibe quickly.</div>
+
+        <div class="preview" id="previewBox">
+          <div class="hero" id="heroBox">
+            <div class="kicker" id="kicker">Preview • Homepage Hero</div>
+            <h3 class="headline" id="headline">Drop the next collection.</h3>
+            <div id="bodyText" style="color:var(--muted);font-size:13px;line-height:1.5;">
+              Clean layout, strong typography, and a clear call-to-action. Your choices will apply here.
+            </div>
+            <a class="cta" id="cta" href="javascript:void(0)">Shop Now</a>
+          </div>
+          <div style="margin-top:10px;color:var(--muted);font-size:12px;">
+            Accent is used for buttons/links; background + primary affect overall feel.
+          </div>
+        </div>
+
+        <h2 style="margin-top:14px;">Submission Output</h2>
+        <div class="hint">After you confirm, your full submission appears here (copy/paste to anyone or to an AI).</div>
+        <div class="card success" id="statusBox" style="display:none;padding:12px;">
+          <b>Submitted!</b> You can now copy the JSON below or click “Download JSON”.
+        </div>
+        <pre id="output">{ "status": "Not submitted yet" }</pre>
+
+        <div class="tiny" style="margin-top:10px;">
+          If you want submissions to auto-save to Google Sheets or email you, you can connect this page to a simple backend
+          later (Formspree, Firebase, Supabase, etc.).
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+  const vibes = ["Luxury","Minimal","Bold","Clean","Streetwear","Sneaker Boutique","High-End","Sporty","Edgy","Modern"];
+  const state = {
+    activeBrand: "kalam",
+    kalam: defaultBrand(),
+    scope: defaultBrand(),
+    submitted: false
+  };
+
+  function defaultBrand(){
+    return {
+      vibe: [],
+      goal: "",
+      desc: "",
+      audience: "",
+      sections: "",
+      fontHeader: "Montserrat",
+      fontBody: "Inter",
+      cPrimary: "#000000",
+      cSecondary: "#f5f5dc",
+      cAccent: "#3b82f6",
+      cBg: "#0b0b0d",
+      pdp: "",
+      func: "",
+      refs: "",
+      sigName: "",
+      agree: false
+    };
+  }
+
+  function el(id){ return document.getElementById(id); }
+
+  function buildChips(){
+    const wrap = el("chips");
+    wrap.innerHTML = "";
+    vibes.forEach(v => {
+      const div = document.createElement("div");
+      div.className = "chip";
+      div.textContent = v;
+      div.dataset.on = "0";
+      div.onclick = () => toggleVibe(v, div);
+      wrap.appendChild(div);
+    });
+  }
+
+  function toggleVibe(v, div){
+    const b = state[state.activeBrand];
+    const idx = b.vibe.indexOf(v);
+    if(idx >= 0){
+      b.vibe.splice(idx,1);
+      div.dataset.on = "0";
+    } else {
+      b.vibe.push(v);
+      div.dataset.on = "1";
+    }
+    renderOutput(false);
+  }
+
+  function switchBrand(name){
+    state.activeBrand = name;
+    el("tab-kalam").classList.toggle("active", name === "kalam");
+    el("tab-scope").classList.toggle("active", name === "scope");
+    loadToInputs();
+    syncChips();
+    updatePreview();
+    renderOutput(false);
+  }
+
+  function syncChips(){
+    const b = state[state.activeBrand];
+    document.querySelectorAll(".chip").forEach(ch => {
+      ch.dataset.on = b.vibe.includes(ch.textContent) ? "1" : "0";
+    });
+  }
+
+  function loadToInputs(){
+    const b = state[state.activeBrand];
+    el("goal").value = b.goal;
+    el("desc").value = b.desc;
+    el("audience").value = b.audience;
+    el("sections").value = b.sections;
+    el("fontHeader").value = b.fontHeader;
+    el("fontBody").value = b.fontBody;
+    el("cPrimary").value = b.cPrimary;
+    el("cSecondary").value = b.cSecondary;
+    el("cAccent").value = b.cAccent;
+    el("cBg").value = b.cBg;
+    el("pdp").value = b.pdp;
+    el("func").value = b.func;
+    el("refs").value = b.refs;
+    el("sigName").value = b.sigName;
+    el("agree").checked = b.agree;
+  }
+
+  function saveFromInputs(){
+    const b = state[state.activeBrand];
+    b.goal = el("goal").value;
+    b.desc = el("desc").value;
+    b.audience = el("audience").value;
+    b.sections = el("sections").value;
+    b.fontHeader = el("fontHeader").value;
+    b.fontBody = el("fontBody").value;
+    b.cPrimary = el("cPrimary").value;
+    b.cSecondary = el("cSecondary").value;
+    b.cAccent = el("cAccent").value;
+    b.cBg = el("cBg").value;
+    b.pdp = el("pdp").value;
+    b.func = el("func").value;
+    b.refs = el("refs").value;
+    b.sigName = el("sigName").value;
+    b.agree = el("agree").checked;
+  }
+
+  // auto-save on input changes
+  ["goal","desc","audience","sections","fontHeader","fontBody","cPrimary","cSecondary","cAccent","cBg","pdp","func","refs","sigName","agree"]
+    .forEach(id => el(id).addEventListener("input", () => { saveFromInputs(); updatePreview(); renderOutput(false); }));
+  el("agree").addEventListener("change", () => { saveFromInputs(); renderOutput(false); });
+
+  function updatePreview(){
+    saveFromInputs();
+    const b = state[state.activeBrand];
+
+    // apply fonts
+    el("headline").style.fontFamily = b.fontHeader + ", Inter, system-ui, Arial, sans-serif";
+    el("bodyText").style.fontFamily = b.fontBody + ", Inter, system-ui, Arial, sans-serif";
+    el("kicker").style.fontFamily = b.fontBody + ", Inter, system-ui, Arial, sans-serif";
+    el("cta").style.fontFamily = b.fontBody + ", Inter, system-ui, Arial, sans-serif";
+
+    // apply colors
+    document.body.style.background = `linear-gradient(180deg, #050507, ${b.cBg} 30%, #06060a)`;
+    el("heroBox").style.borderColor = hexToRgba(b.cSecondary, 0.25);
+    el("heroBox").style.background = `linear-gradient(135deg, ${hexToRgba(b.cSecondary, 0.10)}, rgba(255,255,255,.01))`;
+    el("headline").style.color = b.cSecondary;
+    el("cta").style.borderColor = hexToRgba(b.cAccent, 0.55);
+    el("cta").style.background = hexToRgba(b.cAccent, 0.12);
+  }
+
+  function hexToRgba(hex, a){
+    const h = hex.replace("#","");
+    const r = parseInt(h.substring(0,2),16);
+    const g = parseInt(h.substring(2,4),16);
+    const b = parseInt(h.substring(4,6),16);
+    return `rgba(${r},${g},${b},${a})`;
+  }
+
+  function renderOutput(showSubmitted){
+    const payload = {
+      submitted_at: showSubmitted ? new Date().toISOString() : null,
+      agreement: {
+        summary: "Client confirms intake direction; major changes may require extra fees. Development begins after deposit. Ownership transfers after full payment."
+      },
+      brands: {
+        kalam_kulture: state.kalam,
+        scope_house: state.scope
+      }
+    };
+    // don’t leak checkbox UI states as 0/1; keep boolean
+    el("output").textContent = JSON.stringify(payload, null, 2);
+    if(showSubmitted){
+      el("statusBox").style.display = "block";
+    }
+  }
+
+  function confirmSubmit(){
+    saveFromInputs();
+
+    // validate both brands have signature + agreement
+    const missing = [];
+    ["kalam","scope"].forEach(name => {
+      const b = state[name];
+      if(!b.desc.trim()) missing.push(`${name}: brand description`);
+      if(!b.sections.trim()) missing.push(`${name}: homepage sections`);
+      if(!b.sigName.trim()) missing.push(`${name}: signature name`);
+      if(!b.agree) missing.push(`${name}: agreement checkbox`);
+    });
+
+    if(missing.length){
+      alert("Please complete the following before submitting:\n\n- " + missing.join("\n- "));
+      return;
+    }
+
+    state.submitted = true;
+    renderOutput(true);
+    alert("Submitted! Now click “Download JSON” to send it to Ghali.");
+  }
+
+  function downloadJSON(){
+    renderOutput(state.submitted);
+    const text = el("output").textContent;
+    const blob = new Blob([text], {type:"application/json"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "kalam-scope-intake-submission.json";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+
+  function resetBrand(){
+    if(!confirm("Reset the currently selected brand form? This clears fields for this brand only.")) return;
+    state[state.activeBrand] = defaultBrand();
+    loadToInputs();
+    syncChips();
+    updatePreview();
+    renderOutput(false);
+  }
+
+  // init
+  buildChips();
+  loadToInputs();
+  syncChips();
+  updatePreview();
+  renderOutput(false);
+</script>
+</body>
+</html>
